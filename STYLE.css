@@ -1,0 +1,132 @@
+/* General */
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:#fffaf7;
+    color:#333;
+}
+
+/* Header */
+table{
+    background-color:#fff;
+    padding:15px;
+}
+
+h1,h2,h3{
+    margin:10px 0;
+}
+
+td a{
+    text-decoration:none;
+    color:#7b3f00;
+    font-weight:bold;
+    margin:0 10px;
+}
+
+td a:hover{
+    color:#c97b2a;
+}
+
+/* Line */
+hr{
+    border:none;
+    height:2px;
+    background:#e6d5c3;
+    margin:30px 0;
+}
+
+/* Banner Section */
+center{
+    padding:20px;
+}
+
+center img{
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+center h1{
+    color:#7b3f00;
+    margin-top:20px;
+}
+
+center h3{
+    color:#b87333;
+}
+
+/* Paragraphs */
+p{
+    line-height:1.8;
+    padding:0 20px;
+}
+
+/* Sections */
+h2{
+    color:#7b3f00;
+    padding-left:20px;
+    border-left:5px solid #c97b2a;
+}
+
+h3{
+    color:#a0522d;
+    padding-left:20px;
+}
+
+/* Lists */
+ul{
+    margin-left:40px;
+    line-height:2;
+}
+
+/* Buttons */
+button{
+    background-color:#7b3f00;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+    margin-top:10px;
+}
+
+button:hover{
+    background-color:#c97b2a;
+}
+
+/* Footer */
+center:last-child{
+    background-color:#7b3f00;
+    color:white;
+    padding:25px;
+}
+
+center:last-child h3,
+center:last-child p{
+    color:white;
+}
+
+/* Responsive */
+@media screen and (max-width:768px){
+
+    table,
+    tr,
+    td{
+        display:block;
+        text-align:center;
+        width:100%;
+    }
+
+    td img{
+        margin-bottom:10px;
+    }
+
+    center img{
+        height:auto;
+    }
+
+    ul{
+        margin-left:20px;
+    }
+}
